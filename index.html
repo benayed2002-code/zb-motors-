@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZB Motors — Premium Automobile Dealership</title>
+<style>
+:root{--bg:#0a101d;--card:#121b2e;--line:#243250;--txt:#eef1f7;--mut:#9aa6bf;--acc:#6f93cf;--navy:#1b2a4a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 5vw}
+nav{position:sticky;top:0;z-index:10;background:rgba(10,16,29,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:.7rem;font-weight:800;letter-spacing:.04em;text-decoration:none}
+.brand img{width:42px;height:42px;border-radius:8px;object-fit:contain;background:#fff}
+nav ul{display:flex;gap:1.5rem;list-style:none;font-size:.9rem;color:var(--mut)}
+nav ul a{text-decoration:none}nav ul a:hover{color:var(--txt)}
+.hero{text-align:center;padding:5rem 0 4rem;background:radial-gradient(ellipse 70% 60% at 50% 0%,rgba(111,147,207,.22),transparent 70%)}
+.hero img{width:190px;height:190px;border-radius:20px;object-fit:contain;background:#fff;border:2px solid var(--line);margin-bottom:1.5rem}
+.hero h1{font-size:clamp(2.2rem,7vw,4rem);letter-spacing:.03em;line-height:1.1}
+.hero p{color:var(--mut);margin:.8rem auto 2rem;max-width:520px}
+.btn{display:inline-block;padding:.8rem 1.8rem;border-radius:50px;background:var(--acc);color:#0a101d;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:.95rem}
+.btn.o{background:transparent;color:var(--txt);border:1px solid var(--line)}
+section{padding:4rem 0}
+h2{font-size:1.7rem;margin-bottom:.4rem}
+.sub{color:var(--mut);margin-bottom:2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem}
+.car{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:4/3;background:var(--navy);display:flex;align-items:center;justify-content:center;font-size:2.5rem;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;top:.7rem;left:.7rem;font-size:.72rem;font-weight:700;padding:.2rem .7rem;border-radius:50px;background:#10b981;color:#04130d}
+.tag.v{background:#f43f5e;color:#fff}
+.thumbs{display:flex;gap:.4rem;padding:.5rem .5rem 0}.thumbs img{width:calc(33.33% - .3rem);aspect-ratio:4/3;object-fit:cover;border-radius:8px;cursor:pointer;opacity:.6;border:2px solid transparent}.thumbs img.on{opacity:1;border-color:var(--acc)}
+.cb{padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.cb h3{font-size:1.1rem}
+.specs{display:flex;flex-wrap:wrap;gap:.4rem}
+.specs span{font-size:.75rem;color:var(--mut);border:1px solid var(--line);border-radius:50px;padding:.15rem .65rem}
+.price{font-size:1.3rem;font-weight:800;margin-top:auto}
+.cb .btn{text-align:center;margin-top:.4rem}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2.2rem;display:flex;flex-wrap:wrap;gap:2rem;justify-content:space-between;align-items:center}
+.contact div p{color:var(--mut)}
+.legal{font-size:.8rem;color:var(--mut);border-top:1px solid var(--line);padding:2rem 0 3rem}
+.legal h2{font-size:1rem;color:var(--txt)}
+@media(max-width:640px){nav ul{gap:1rem;font-size:.8rem}.brand span{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top"><img src="logo.jpg" alt="Logo ZB Motors"><span>ZB MOTORS</span></a>
+  <ul><li><a href="#vehicules">Véhicules</a></li><li><a href="#contact">Contact</a></li><li><a href="#mentions">Mentions légales</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <img src="logo.jpg" alt="ZB Motors">
+  <h1>ZB MOTORS</h1>
+  <p>Premium Automobile Dealership. Découvrez les véhicules disponibles et contactez-moi directement.</p>
+  <a href="#vehicules" class="btn">Voir les véhicules</a>
+  <a href="#contact" class="btn o">Me contacter</a>
+</div></header>
+
+<section id="vehicules"><div class="wrap">
+  <h2>Véhicules</h2>
+  <p class="sub">Les annonces en cours. Écrivez-moi pour toute question ou pour organiser une visite.</p>
+  <div class="grid" id="liste"></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact">
+    <div><h2>Contact</h2><p>Une question sur un véhicule ? Écrivez-moi, je réponds rapidement.</p></div>
+    <a class="btn" href="mailto:benayed2002@gmail.com?subject=Contact%20ZB%20Motors">benayed2002@gmail.com</a>
+  </div>
+</div></section>
+
+<footer class="legal" id="mentions"><div class="wrap">
+  <h2>Mentions légales</h2>
+  <p>Éditeur du site : ZB Motors — [NOM ET PRÉNOM / SIRET : À COMPLÉTER]. Contact : benayed2002@gmail.com. Hébergeur : GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+</div></footer>
+
+<script>
+// ===== MODIFIER ICI : une entrée par véhicule =====
+// Laisse "" pour une info inconnue : elle ne s'affiche pas. statut : "disponible" ou "vendu"
+var VEHICULES = [
+  {nom:"Renault Twingo", annee:"", km:"", carburant:"", boite:"", extra:[], prix:"", statut:"disponible",
+   photos:["twingo-1.jpg","twingo-2.jpg","twingo-3.jpg"]},
+  {nom:"Nissan Micra", annee:"", km:"", carburant:"", boite:"", extra:[], prix:"", statut:"disponible",
+   photos:["micra-1.jpg","micra-2.jpg","micra-3.jpg"]},
+  {nom:"Renault Clio", annee:"", km:"", carburant:"", boite:"", extra:["Toit ouvrant"], prix:"", statut:"disponible",
+   photos:["clio-1.jpg","clio-2.jpg","clio-3.jpg"]}
+];
+var el = document.getElementById('liste');
+VEHICULES.forEach(function(v){
+  var vendu = v.statut === 'vendu';
+  var specs = [v.annee, v.km, v.carburant, v.boite].concat(v.extra || []).filter(Boolean)
+    .map(function(s){ return '<span>'+s+'</span>'; }).join('');
+  var thumbs = v.photos.length > 1 ? '<div class="thumbs">' + v.photos.map(function(p,i){
+    return '<img src="'+p+'" alt="Photo '+(i+1)+' '+v.nom+'" class="'+(i===0?'on':'')+'">'; }).join('') + '</div>' : '';
+  var sujet = encodeURIComponent('Renseignements : ' + v.nom);
+  el.insertAdjacentHTML('beforeend',
+    '<article class="car"><div class="ph"><img class="main" src="'+v.photos[0]+'" alt="'+v.nom+'"><span class="tag'+(vendu?' v':'')+'">'+(vendu?'Vendu':'Disponible')+'</span></div>'+thumbs+
+    '<div class="cb"><h3>'+v.nom+'</h3>'+(specs?'<div class="specs">'+specs+'</div>':'')+
+    '<div class="price">'+(v.prix || 'Prix sur demande')+'</div>'+
+    (vendu ? '' : '<a class="btn" href="mailto:benayed2002@gmail.com?subject='+sujet+'">Je suis intéressé</a>')+
+    '</div></article>');
+});
+el.addEventListener('click', function(e){
+  if (e.target.parentNode.className !== 'thumbs') return;
+  var car = e.target.closest('.car');
+  car.querySelector('.main').src = e.target.src;
+  car.querySelectorAll('.thumbs img').forEach(function(i){ i.classList.remove('on'); });
+  e.target.classList.add('on');
+});
+</script>
+</body>
+</html>
