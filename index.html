@@ -49,7 +49,7 @@ h2{font-size:1.7rem;margin-bottom:.4rem}
 <body>
 <nav><div class="wrap">
   <a class="brand" href="#top"><img src="logo.jpg" alt="Logo ZB Motors"><span>ZB MOTORS</span></a>
-  <ul><li><a href="#vehicules">Véhicules</a></li><li><a href="#contact">Contact</a></li><li><a href="#mentions">Mentions légales</a></li></ul>
+  <ul><li><a href="#vehicules">Véhicules</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li><li><a href="#mentions">Mentions légales</a></li></ul>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
@@ -66,16 +66,25 @@ h2{font-size:1.7rem;margin-bottom:.4rem}
   <div class="grid" id="liste"></div>
 </div></section>
 
+<section id="services"><div class="wrap">
+  <h2>Services</h2>
+  <p class="sub">En plus de la vente de véhicules, ZB Motors vous accompagne sur :</p>
+  <div class="grid">
+    <article class="car"><div class="cb"><h3>📄 Cartes grises</h3><p class="sub" style="margin:0">Démarches de carte grise (certificat d’immatriculation) pour votre véhicule.</p><a class="btn" href="mailto:zb.motors.fr@gmail.com?subject=Demande%20carte%20grise">Me contacter</a></div></article>
+    <article class="car"><div class="cb"><h3>🔧 Diagnostics</h3><p class="sub" style="margin:0">Diagnostic de véhicule : contrôle de l’état et recherche de pannes.</p><a class="btn" href="mailto:zb.motors.fr@gmail.com?subject=Demande%20de%20diagnostic">Me contacter</a></div></article>
+  </div>
+</div></section>
+
 <section id="contact"><div class="wrap">
   <div class="contact">
     <div><h2>Contact</h2><p>Une question sur un véhicule ? Écrivez-moi, je réponds rapidement.</p></div>
-    <a class="btn" href="mailto:benayed2002@gmail.com?subject=Contact%20ZB%20Motors">benayed2002@gmail.com</a>
+    <div style="display:flex;flex-wrap:wrap;gap:.7rem"><a class="btn" href="tel:+33616628630">📞 06 16 62 86 30</a><a class="btn o" href="mailto:zb.motors.fr@gmail.com?subject=Contact%20ZB%20Motors">✉️ zb.motors.fr@gmail.com</a></div>
   </div>
 </div></section>
 
 <footer class="legal" id="mentions"><div class="wrap">
   <h2>Mentions légales</h2>
-  <p>Éditeur du site : ZB Motors — [NOM ET PRÉNOM / SIRET : À COMPLÉTER]. Contact : benayed2002@gmail.com. Hébergeur : GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+  <p>Éditeur du site : ZB Motors — SIREN 103 527 438. Contact : zb.motors.fr@gmail.com, 06 16 62 86 30. Hébergeur : GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
 </div></footer>
 
 <script>
@@ -101,7 +110,7 @@ VEHICULES.forEach(function(v){
     '<article class="car"><div class="ph"><img class="main" src="'+v.photos[0]+'" alt="'+v.nom+'"><span class="tag'+(vendu?' v':'')+'">'+(vendu?'Vendu':'Disponible')+'</span></div>'+thumbs+
     '<div class="cb"><h3>'+v.nom+'</h3>'+(specs?'<div class="specs">'+specs+'</div>':'')+
     '<div class="price">'+(v.prix || 'Prix sur demande')+'</div>'+
-    (vendu ? '' : '<a class="btn" href="mailto:benayed2002@gmail.com?subject='+sujet+'">Je suis intéressé</a>')+
+    (vendu ? '' : '<a class="btn" href="mailto:zb.motors.fr@gmail.com?subject='+sujet+'">Je suis intéressé</a>')+
     '</div></article>');
 });
 el.addEventListener('click', function(e){
